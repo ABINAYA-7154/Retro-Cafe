@@ -1,0 +1,17 @@
+<!-- File: C:\Users\pc\retro-cafe\src\app\app.html -->
+<header class="navbar">
+  <div class="logo">RETRO CAFE</div>
+  <nav class="menu">
+    <a routerLink="/" routerLinkActive="active-link" [routerLinkActiveOptions]="{ exact: true }">HOME</a>
+    <a routerLink="/recipes" routerLinkActive="active-link">RECIPES</a>
+    <a routerLink="/about" routerLinkActive="active-link">ABOUT</a>
+    <a routerLink="/contact-us" routerLinkActive="active-link">CONTACT US</a>
+  </nav>
+</header>
+
+<main *ngIf="isHomeRoute" class="hero">
+  <h1>Welcome to Retro Cafe</h1>
+  <p>Where code smells like freshly brewed coffee.</p>
+</main>
+
+<router-outlet></router-outlet>

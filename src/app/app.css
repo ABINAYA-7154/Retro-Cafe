@@ -1,0 +1,85 @@
+/* File: C:\Users\pc\retro-cafe\src\styles.css */
+
+/* Reset and base layout */
+body {
+  margin: 0;
+  padding-top: 64px; /* Accommodates fixed navbar */
+  font-family: 'Courier New', monospace;
+  background-color: #f4f0fa;
+  color: #2a192f;
+  box-sizing: border-box;
+}
+
+/* Universal container for routed views */
+section,
+main,
+div.view-content {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 2rem;
+  display: block;
+}
+
+/* Navbar styling */
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 64px;
+  background-color: #4c2c72;
+  color: rgb(118, 100, 184);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 1.5rem;
+  font-family: 'Courier New', monospace;
+  z-index: 1000;
+  border-bottom: 2px solid #3a2159;
+}
+
+.logo {
+  font-weight: bold;
+  font-size: 1.8rem;
+  color: #ffffff;
+}
+
+.menu {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.menu a {
+  color: #ffd4a3;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.2s ease;
+}
+
+.menu a:hover,
+.menu .active-link {
+  color: #d5bdfc;
+}
+
+/* Hero block styling (root view only) */
+.hero {
+  background-color: #e8daf8;
+  padding: 6rem 2rem 4rem;
+  margin-top: 110px;
+  text-align: center;
+  border-radius: 0 0 12px 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.hero h1 {
+  font-size: 2.8rem;
+  color: #4c2c72;
+  margin-bottom: 1.2rem;
+}
+
+.hero p {
+  font-size: 1.4rem;
+  color: #563f8f;
+}

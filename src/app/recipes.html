@@ -1,0 +1,25 @@
+<!-- File: C:\Users\pc\retro-cafe\src\app\recipes.html -->
+<header class="navbar">
+  <div class="logo">RETRO CAFE</div>
+  <nav class="menu">
+    <a routerLink="/" routerLinkActive="active-link">HOME</a>
+    <a routerLink="/recipes" routerLinkActive="active-link">RECIPES</a>
+    <a routerLink="/about" routerLinkActive="active-link">ABOUT</a>
+    <a routerLink="/contact-us" routerLinkActive="active-link">CONTACT US</a>
+  </nav>
+</header>
+
+<section class="recipes-section">
+  <h1>RECIPES</h1>
+  <div class="recipes-grid">
+    <div class="recipe-card" *ngFor="let recipe of recipes">
+      <div class="card-front">
+        <h2>{{ recipe.name }}</h2>
+        <p class="price">{{ recipe.price }}</p>
+      </div>
+      <div class="card-back">
+        <p>{{ recipe.details }}</p>
+      </div>
+    </div>
+  </div>
+</section>

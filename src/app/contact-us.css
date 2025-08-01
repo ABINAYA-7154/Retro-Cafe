@@ -1,0 +1,51 @@
+/* File: C:\Users\pc\retro-cafe\src\app\contact.css */
+
+.contact-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 80vh;
+  background-color: #f5e6ff; /* Light retro purple */
+  padding-top: 80px; /* Offset beneath navbar */
+}
+
+.contact-content {
+  background-color: #fff;
+  padding: 2rem 2.5rem;
+  border-radius: 8px;
+  text-align: center;
+  font-family: 'Courier New', monospace;
+  color: #7a4e6d;
+  box-shadow: 0 0 12px rgba(122, 78, 109, 0.3);
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.contact-content h1 {
+  font-size: 2.4rem;
+  margin-bottom: 1.2rem;
+  color: #6a0dad;
+}
+
+.contact-content p {
+  font-size: 1.2rem;
+  margin-bottom: 1.5rem;
+  line-height: 1.8;
+  color: #4a2a6a;
+}
+
+.contact-content ul {
+  list-style: none;
+  padding: 0;
+  font-size: 1rem;
+  line-height: 1.8;
+  color: #5e3a87;
+}
+
+.contact-content h3 {
+  font-size: 1.4rem;
+  margin-top: 1.8rem;
+  margin-bottom: 1rem;
+  color: #7c4dff;
+}

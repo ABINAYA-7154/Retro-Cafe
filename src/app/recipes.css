@@ -1,0 +1,88 @@
+/* File: C:\Users\pc\retro-cafe\src\app\recipes.css */
+
+body {
+  margin: 0;
+  background-color: #f4f0fa;
+  font-family: 'Courier New', monospace;
+  color: #2a192f;
+}
+
+.menu a {
+  margin-left: 2rem;
+  text-decoration: none;
+  font-weight: bold;
+  color: #ffffff;
+  transition: color 0.2s ease;
+}
+
+.menu a:hover,
+.menu .active-link {
+  color: #d5bdfc;
+}
+
+.navbar {
+  background-color: #4c2c72;
+  padding: 1rem 2rem;
+  border-bottom: 2px solid #3a2159;
+}
+
+.logo {
+  font-weight: bold;
+  font-size: 1.8rem;
+  color: #ffffff;
+}
+
+.recipes-section {
+  background-color: #e8daf8;
+  border: 2px solid #d8c1f0;
+  border-radius: 12px;
+  padding: 2rem;
+  margin: 2rem auto;
+  text-align: center;
+  max-width: 1400px;
+}
+
+.recipes-section h1 {
+  font-size: 2rem;
+  color: #4c2c72;
+  margin-bottom: 2rem;
+}
+
+.recipes-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /* 👈 4 cards per row */
+  gap: 2rem;
+}
+
+.recipe-card {
+  background-color: #f5e6ff; /* 👈 soft purple interior */
+  border: 2px solid #4c2c72; /* 👈 hard purple border */
+  border-radius: 12px;
+  box-shadow: 0 0 14px rgba(0, 0, 0, 0.05);
+  padding: 1.5rem;
+  text-align: center;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.recipe-card:hover {
+  transform: scale(1.02);
+}
+
+.card-front h2 {
+  font-size: 1.5rem;
+  color: #4c2c72;
+  margin-bottom: 0.5rem;
+}
+
+.price {
+  font-size: 1.2rem;
+  color: #563f33;
+}
+
+.card-back {
+  margin-top: 1rem;
+  font-size: 1rem;
+  color: #3d2a45;
+  font-style: italic;
+}
